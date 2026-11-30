@@ -1,42 +1,15 @@
-import java.sql.SQLOutput;
 import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        // arithmetic
-        int x = 10;
-        int y = 2;
-        int z;
+        String name = "Bro code";
 
-        // z = x + y;
-        // z = x - y;
-        // z = x / y;
-        // z = x % y; <- Modulus operator
-        z = x * y;
-
-        // AUGMENTED ASSIGNMENT OPERATORS
-        int a = 10;
-        int b = 3;
-        a += b;
-        a -= b;
-        a *= b;
-        a /= b;
-        a %= b;
+        int length = name.length();
+        char letter = name.charAt(0);
+        int index = name.indexOf(" ");
+        int lastIndex = name.lastIndexOf("o");
 
 
-        //INCREAMENT AND DECREMENT OPERATIONS
-        int m = 1;
-        m++;
-        m--;
-
-        //ORDER OF OPERATIONS
-        double result = 3 + 4 * (7 - 5) / 2.0;
-
-        System.out.println(result);
-
-        System.out.println(m);
+        System.out.println(index);
     }
 }
-
-
-
