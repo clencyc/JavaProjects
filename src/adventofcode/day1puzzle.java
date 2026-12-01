@@ -68,7 +68,6 @@ public class day1puzzle {
                 int mostCommonId = uniqueIds.get(maxIndex);
                 int count = frequencies.get(maxIndex);
 
-                System.out.println("#" + (top + 1) + " Most Common ID: " + mostCommonId + " (appeared " + count + " times)");
                 result *= mostCommonId;
 
                 frequencies.set(maxIndex, -1);
@@ -81,16 +80,3 @@ public class day1puzzle {
         }
     }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
